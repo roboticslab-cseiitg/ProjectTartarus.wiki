@@ -16,7 +16,7 @@ WiringPi-Prolog wrapper is hosted [here](https://github.com/webglider/WiringPi-P
 6. Copy the wipi folder from the unzipped folder(step 4) to the folder returned in step 5.
 7. Get out of superuser if still in it.
 8. Go to your working directory( the folder where you will be working with your project files).
-9. Copy the ‘platform_pi.pl’([provided here](https://drive.google.com/open?id=0B5fn-iVXebaTR3hnYnpLc3RoRTQ)) file in this directory.
+9. Copy the ‘platform_pi.pl’ ([provided here](https://drive.google.com/open?id=0B5fn-iVXebaTR3hnYnpLc3RoRTQ)) file in this directory.
 10. Now start prolog with sudo permission(very important):
 <br>```$ sudo swipl```
 11. Consult the `platform_pi.pl` using:
