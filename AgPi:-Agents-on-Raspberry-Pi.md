@@ -12,12 +12,12 @@ WiringPi is a C library which provides APIs to access the GPIO pins and other pe
 4. Unzip the WiringPi-Prolog zip file using the command:<br>```$ unzip <file_name>```
 5. Check the swi-prolog installation directory. Generally the location is ‘/usr/lib/swi-prolog’. To check otherwise use the following commands:
 <br>```$ swipl```
-<br>```?- file_search_path(swi, X).			//returns installation directory.```
-6. Copy the wipi folder from the unzipped folder(step 4) to the folder returned in step 5.
+<br>```?- file_search_path(swi, X).```
+6. Copy the wipi folder from the unzipped folder (step 4) to the folder returned in step 5.
 7. Get out of superuser if still in it.
-8. Go to your working directory( the folder where you will be working with your project files).
+8. Go to your working directory (the folder where you will be working with your project files).
 9. Copy the ‘platform_pi.pl’ ([provided here](https://drive.google.com/open?id=0B5fn-iVXebaTR3hnYnpLc3RoRTQ)) file in this directory.
-10. Now start prolog with sudo permission(very important):
+10. Now start prolog with sudo permission (very important):
 <br>```$ sudo swipl```
 11. Consult the `platform_pi.pl` using:
 <br>```?- consult('platform_pi.pl').``` 
