@@ -3,9 +3,8 @@
 ## Getting Started
 WiringPi is a C library which provides APIs to access the GPIO pins and other peripherals of Raspberry Pi. Thanks to the efforts of [Midhul Verma](https://github.com/webglider) and Nikhil Teja Alamanda, a WiringPi-Prolog wrapper was created as a part AgPi project. Through this wrapper, Tartarus agents can access the different peripherals of a Raspberry Pi. 
 WiringPi-Prolog wrapper is hosted [here](https://github.com/webglider/WiringPi-Prolog).
-# Installing and loading the WiringPi-Prolog interface
 
-# Tartarus-test
+### Installing and loading the WiringPi-Prolog interface
 
 1. Install the latest version of Raspbian on Raspberry Pi. The OS can be downloaded from the following [link](https://www.raspberrypi.org/downloads/raspbian/) .
 2. Install swi-prolog on the system(as root user) using the command:<br>```% sudo apt-get install swi-prolog```
