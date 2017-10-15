@@ -39,7 +39,7 @@ Tartarus provides a range of predicates to be used in conjunction with agent pro
 | Platform predicates| Agent predicates| Log Server | Miscellaneous |
 |:-------------: |:-------------:|:-----:|:---------------:|
 | [start_tartarus/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/start_tartarus-2) | create_mobile_agent/3 | set_log_server/2|get_new_name/2|
-| close_tartarus/0  | create_static_agent/3|   send_log/2 | get_new_name_alpha/1|
+| [close_tartarus/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/close_tartarus)  | create_static_agent/3|   send_log/2 | get_new_name_alpha/1|
 |  reset_tartarus/0     |   purge_agent/1    |   -   | - |
 | reset_tartarus/0 | purge_agent/1 | - | - |
 | print_tartarus_status/0 | execute_agent/3 | - | - |
