@@ -31,3 +31,26 @@ tar -xvf <tar ball> -C <desired location>
 4.	In a new command line terminal, type: swipl
 5.	This will start an SWI-Prolog session. Now to load the Tartarus platform, enter the command: 
 consult(‘/home/<Installed Tartarus directory>/platform.pl’).
+
+## Tartarus Built-in Predicates
+
+Tartarus provides a range of predicates to be used in conjunction with agent programming. They have been categorized below for convenience.
+
+| Platform predicates| Agent predicates| Log Server | Miscellaneous |
+|:-------------: |:-------------:|:-----:|:---------------:|
+| start_tartarus/2 | create_mobile_agent/3 | set_log_server/2|get_new_name/2|
+| close_tartarus/0  | create_static_agent/3|   send_log/2 | get_new_name_alpha/1|
+|  reset_tartarus/0     |   purge_agent/1    |   -   | - |
+| reset_tartarus/0 | purge_agent/1 | - | - |
+| print_tartarus_status/0 | execute_agent/3 | - | - |
+| assert_file_to_tartarus/1| execute_agent /4| - | - |			
+| get_tartarus_details/2 | add_payload/2	| - | - |
+| set_token/1 |	remove_payload/2| - | - |				
+| load_tartarus_state/1 | clone_agent/3 | - | - |	
+| save_tartarus_state/1 | move_agent/2  | - | - |		
+| - |  save_agent/2 | - | - |
+| - | isexist_agent/3| - | - |
+| - | list_ agent/0 | - | - |
+			
+		
+			
