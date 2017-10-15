@@ -27,7 +27,7 @@ Let `square_coordinate/2` and `point/1` be predicates defined as follows:
 ?- square_coordinate(10,10).
 ?- square_coordinate(10,0).
 ?- point(1).
-`
+```
 
 Suppose the payload to be carried by an agent are the clauses for `square_coordinate/2` and `point/1`. The following add_payload predicate ensures that the clauses for the above two predicates are carried with the agent named myagent as and when it migrates to another platform. 
 ```
