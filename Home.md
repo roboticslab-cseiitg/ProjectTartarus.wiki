@@ -48,7 +48,7 @@ Tartarus provides a range of predicates to be used in conjunction with agent pro
 | [load_tartarus_state/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/load_tartarus_state) | [clone_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/clone_agent) | - | - |	
 | [save_tartarus_state/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/save_tartarus_state) | [move_agent/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/move_agent)  | - | - |
 | - |  [add_token/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/add_token) | - | - |		
-| - |  save_agent/2 | - | - |
+| - |  [save_agent/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/save_agent) | - | - |
 | - | isexist_agent/3| - | - |
 | - | list_ agent/0 | - | - |
 			
