@@ -42,7 +42,7 @@ Tartarus provides a range of predicates to be used in conjunction with agent pro
 | [close_tartarus/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/close_tartarus)  | create_static_agent/3|   send_log/2 | get_new_name_alpha/1|
 |  [reset_tartarus/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/reset_tartarus)     |   purge_agent/1    |   -   | - |
 | [print_tartarus_status/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/print_tartarus_status) | execute_agent/3 | - | - |
-| assert_file_to_tartarus/1| execute_agent /4| - | - |			
+| [assert_file_to_tartarus/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/assert_file_to_tartarus)| execute_agent /4| - | - |			
 | get_tartarus_details/2 | add_payload/2	| - | - |
 | set_token/1 |	remove_payload/2| - | - |				
 | load_tartarus_state/1 | clone_agent/3 | - | - |	
