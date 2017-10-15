@@ -21,10 +21,25 @@ This predicate is used for starting a Tartarus platform. It initializes all glob
 
 If the first predicate above is successful, the SWI-Prolog terminal will display the following message:
 ```
-=====================================================
-      Welcome to Tartarus Multi-Agent Platform
-     This platform is running on localhost: 6000
-=====================================================
+************************************************
+Welcome to Tartarus Multi-Agent Platform ..
+(Ver.1.1, 30th January 2017).
 
-CAUTION: If you intend to run several platforms in the same machine ensure to use different ports else the system will throw an error.
+Copyrights 2017: Robotics Lab.,
+Dept. of Computer Science & Engg.,
+Indian Institute of Technology Guwahati,
+
+For any query contact:
+semwaltushar@gmail.com
+sbnair.tartarus@gmail.com.in
+Note: Relevant manuals are available inside the User Manuals folder.
+           of the installation directory of Tartarus..
+************************************************
+
+===========================================
+        Tartarus Platform launched!
+                                @             
+        Running on IP = localhost, Port = 12211
+===========================================
+
 ```
