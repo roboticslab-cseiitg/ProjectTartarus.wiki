@@ -1,6 +1,6 @@
 #### Syntax:
 ```
-load_tartarus_state(FileName)   %  Loads the state of the platform saved in a file.  %
+load_tartarus_state(FileName)   %  Loads the state of the platform saved in a file. 
 FileName: <atom +>
 ```
 
