@@ -3,7 +3,8 @@
 remove_payload(Agent_name, RemovePredList)  % Removes all clauses for the predicates specified in the RemovePredList.
 ```
 **Agent_name**: <atom + >
-**RemovePredList**: <atom list>
+**RemovePredList**: <atom list +>
+
 
 #### Description:
 
