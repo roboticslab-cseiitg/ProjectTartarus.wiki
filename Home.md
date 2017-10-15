@@ -43,7 +43,7 @@ Tartarus provides a range of predicates to be used in conjunction with agent pro
 |  [reset_tartarus/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/reset_tartarus)     |   [purge_agent/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/purge_agent)    |   -   | - |
 | [print_tartarus_status/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/print_tartarus_status) | [execute_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/execute_agent) | - | - |
 | [assert_file_to_tartarus/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/assert_file_to_tartarus)| [execute_agent/4](https://github.com/tushar-semwal/ProjectTartarus/wiki/execute_agent_4)| - | - |			
-| [get_tartarus_details/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/get_tartarus_details) | add_payload/2	| - | - |
+| [get_tartarus_details/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/get_tartarus_details) | [add_payload/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/add_payload)	| - | - |
 | [set_token/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/set_token) |	remove_payload/2| - | - |				
 | [load_tartarus_state/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/load_tartarus_state) | clone_agent/3 | - | - |	
 | [save_tartarus_state/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/save_tartarus_state) | move_agent/2  | - | - |
