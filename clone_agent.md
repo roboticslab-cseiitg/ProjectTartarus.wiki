@@ -17,5 +17,5 @@ This predicate is used for cloning of agents. The agent named Agent_name is clon
 
 #### Example:
 ```
-?- clone_agent(myagent,(localhost,5656),Clone_name). Clone_name = myagent.
+?- clone_agent(myagent,(localhost,5656),Clone_name). % Clone_name = myagent.
 ```
