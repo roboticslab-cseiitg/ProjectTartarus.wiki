@@ -1,6 +1,8 @@
 #### Syntax:
+
 ```
-execute_agent(Agent_name,(IP, Port), Handler)  % Executes the default handler code of the agent at the specified platform. ```
+execute_agent(Agent_name,(IP, Port), Handler)  % Executes the default handler code of the agent at the specified platform. 
+```
 **Agent_name**: <atom + >
 **IP**: <atom + >
 **Port**: <integer +>
