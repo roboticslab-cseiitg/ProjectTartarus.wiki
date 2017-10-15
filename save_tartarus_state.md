@@ -13,6 +13,6 @@ This predicate saves the current state of the platform into a file with name Fil
 ?- save_tartarus_state(‘E:/platform_state.txt’).
 ```
 
-**Note the forward slash / used here.**
+**Note the forward slash '/' used here.**
 
 On successful execution of the above predicate, a file is created in the specified location containing the state of the platform. (In above example, a *.txt* extension has been used. However, one may use any file format).
