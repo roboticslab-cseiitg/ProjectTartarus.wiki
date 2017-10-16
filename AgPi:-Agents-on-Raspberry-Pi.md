@@ -80,7 +80,8 @@ Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as
             <br>- Reg: Address of the register from which the value is to be read.
             <br>- Val: The value stored in the register returned by the command.
 
-             Note: `wiringPiI2CReadReg16(Fd,Reg,Val)` is also available.
+#### Note: `wiringPiI2CReadReg16(Fd,Reg,Val)` is also available.
+
 <br><b>Example for IMU:</b>
       1. Follow the first three steps of I2C to connect the IMU to Raspberry pi.
       2. Now once we get the address we type the following commands:
