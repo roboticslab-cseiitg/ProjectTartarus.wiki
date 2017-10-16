@@ -74,18 +74,18 @@ Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as
             <br>- Fd: The value of Fd obtained from the setup command.
             <br>- Reg: Address of the register to which the value is to be written.
             <br>- Val: The value to be written to the particular register (reg).
-            **Note: wiringPiI2CWriteReg16(Fd,reg,Val) is also available**
+            
       * <b>`wiringPiI2CReadReg8(Fd,Reg,Val)`:</b> To read the output from a particular register on the device.
             <br>- Fd: The value of Fd obtained from the setup command.
             <br>- Reg: Address of the register from which the value is to be read.
             <br>- Val: The value stored in the register returned by the command.
 
-#### Note: `wiringPiI2CReadReg16(Fd,Reg,Val)` is also available.
+#### Note: `wiringPiI2CReadReg16(Fd,Reg,Val)` and `wiringPiI2CWriteReg16(Fd,reg,Val)` are also available.
 
 <br><b>Example for IMU:</b>
       1. Follow the first three steps of I2C to connect the IMU to Raspberry pi.
       2. Now once we get the address we type the following commands:
-      <br>```?- wiringPiI2CSetup(0x68, Fd).```                  --returns the value of Fd(4 in this case) to be used in later commands.
+      <br>```?- wiringPiI2CSetup(0x68, Fd).```                  --returns the value of Fd (4 in this case) to be used in later commands.
       <br>```?- wiringPiI2CWriteReg8(4,0x6b,0x00).```           --sets a value to particular registers (refer to IMU datasheet) to awaken the device.
       <br>```?- wiringPiI2CWriteReg8(4,0x6c,0x00).```           --sets a value to particular registers to awaken the device.
       <br>```?- wiringPiI2CWriteReg8(4,0x74,0x00).```           --sets a value to particular registers to awaken the device.
