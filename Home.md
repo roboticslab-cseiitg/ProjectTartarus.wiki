@@ -27,10 +27,12 @@ Follow the steps below to install Tartarus on your Windows-based machine:
 sudo apt-get install swipl
 2.	Download the tarball from [here](http://www.iitg.ernet.in/cse/robotics/?page_id=2302).
 3.	Untar the tarball to any desired location in your system. Use the following command to untar the tarball: 
-tar -xvf <tar ball> -C <desired location>
-4.	In a new command line terminal, type: swipl
+
+```tar -xvf <tar ball> -C <desired location>```
+4.	In a new command line terminal, type: 
+        ```$ swipl```
 5.	This will start an SWI-Prolog session. Now to load the Tartarus platform, enter the command: 
-consult(‘/home/<Installed Tartarus directory>/platform.pl’).
+        ```consult(‘/home/<Installed Tartarus directory>/platform.pl’).```
 
 ## Tartarus Built-in Predicates
 
