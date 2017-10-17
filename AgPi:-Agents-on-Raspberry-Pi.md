@@ -6,18 +6,18 @@ WiringPi is a C library which provides APIs to access the GPIO pins and other pe
 
 ### Installing and loading the WiringPi-Prolog interface
 
-1. Install the latest version of Raspbian on Raspberry Pi. The OS can be downloaded from the following [link](https://www.raspberrypi.org/downloads/raspbian/) .
-2. Install swi-prolog on the system (as root user) using the command:<br>```% sudo apt-get install swi-prolog```
-3. Download/Copy the WiringPi-Prolog tar file ([provided here](https://drive.google.com/open?id=0B5fn-iVXebaTOFFPUUNtdUxTdXM)) onto the Raspberry pi.
+1. Make sure the latest version of Raspbian OS (or any Debian based OS) is installed on Raspberry Pi. The OS can be downloaded from the following [link](https://www.raspberrypi.org/downloads/raspbian/).
+2. Install SWI-Prolog on the Raspberry Pi OS (as root user) using the command:<br>```% sudo apt-get install swi-prolog```
+3. Download/Copy the WiringPi-Prolog tar file ([click here](https://drive.google.com/open?id=0BwomYMAGUtKIMjg4RnNjajhCX28)) onto the Raspberry Pi.
 4. Unzip the WiringPi-Prolog zip file using the command:<br>```$ unzip <file_name>```
-5. Check the swi-prolog installation directory. Generally the location is ‘/usr/lib/swi-prolog’. To check otherwise use the following commands:
+5. Check the swi-prolog installation directory. Generally the location is ‘/usr/lib/swi-prolog’. To confirm, use the following commands on the terminal:
 <br>```$ swipl```
 <br>```?- file_search_path(swi, X).```
 6. Copy the wipi folder from the unzipped folder (step 4) to the folder returned in step 5.
-7. Get out of superuser if still in it.
+7. Get out of superuser if still in it. You can do this by closing all the terminals which are currently running and then starting a new terminal.
 8. Go to your working directory (the folder where you will be working with your project files).
-9. Copy the ‘platform_pi.pl’ ([provided here](https://drive.google.com/open?id=0B5fn-iVXebaTR3hnYnpLc3RoRTQ)) file in this directory.
-10. Now start prolog with sudo permission (very important):
+9. Copy the ‘platform_pi.pl’ ([provided here](https://drive.google.com/open?id=0BwomYMAGUtKILVdzSXpnbmhzQlE)) file in this directory.
+10. Now start prolog with sudo permission (**very important**):
 <br>```$ sudo swipl```
 11. Consult the `platform_pi.pl` using:
 <br>```?- consult('platform_pi.pl').``` 
@@ -25,12 +25,13 @@ WiringPi is a C library which provides APIs to access the GPIO pins and other pe
 12. Execute the command:
 <br>```?- start_peripherals.```
        <br>This will start the Peripheral Interface. Make sure no errors occur during this step.
-13. Now the peripheral interface is ready, and you can use WiringPi Prolog predicates to control the GPIO pins.
+13. Now the peripheral interface is ready, and you can use WiringPi-Prolog predicates to control the GPIO pins.
 
 ## AgPi built-in predicates
 Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as in AgPi but just comes with a flavor of Prolog.
 
 ## GPIO pin mapping for WiringPi
+Below is the pin mapping between AgPi and Raspberry pins. The column **wPi** is the one which we use and its equivalent pin is under the column BCM. A physical hardware layout is also shown in the below figure.
 ![alt text](https://github.com/tushar-semwal/ProjectTartarus/blob/master/Images/gpio_readall1.png)
 
 ### General Purpose Input Output
@@ -49,8 +50,8 @@ Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as
       * Pin: GPIO pin number according to WiringPi.
       * ValueReturned: set value HIGH (1) or LOW (0) for the pin.
 <br><b>Example for LED:</b>
-      1. Connect positive of led to GPIO pin 1(see WiringPi pin mapping) along with a resistance in series.
-      2. Connect negative of led to GPIO pin 0(see WiringPi pin mapping).
+      1. Connect positive of led to GPIO pin 1(see AgPi pin mapping) along with a resistance in series.
+      2. Connect negative of led to GPIO pin 0(see AgPi pin mapping).
       3. Write the following code to light up the LED:
             <br>```?- pinMode(0,0).```                --set pinmode of pin 0 to 0 for output.
             <br>```?- pinMode(1,0).```                --set pinmode of pin 1 to 0 for output.
