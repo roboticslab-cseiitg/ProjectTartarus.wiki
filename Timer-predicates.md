@@ -1,11 +1,11 @@
 The commands are mentioned below:
-1. <b>delay(t):</b> Used to apply a delay of *t* milliseconds.
+1. ```delay(t)```: Used to apply a delay of *t* milliseconds.
       * *t*: Time in milliseconds.
-2. <b>delayMicroseconds(t):</b> Used to apply a delay of t microseconds.
+2. ```delayMicroseconds(t)```: Used to apply a delay of t microseconds.
       * *t*: Time in microseconds.
-3. <b>millis(T):</b> It returns a number (T) representing the number of milliseconds since the program called one of the AgPi functions. It returns an unsigned 32-bit number which wraps after 49 days.
+3. ```millis(T)```: It returns a number (T) representing the number of milliseconds since the program called one of the AgPi functions. It returns an unsigned 32-bit number which wraps after 49 days.
       * T: Time in milliseconds returned by the function.
-4. <b>micros(T):</b> It returns a number representing the number of microseconds since the program called one of the AgPi functions. It returns an unsigned 32-bit number which wraps after approximately 71 minutes.
+4. ```micros(T)```: It returns a number representing the number of microseconds since the program called one of the AgPi functions. It returns an unsigned 32-bit number which wraps after approximately 71 minutes.
       * T: Time in microseconds returned by the function.
 
 <br><b>Example for LED blinking:</b>
