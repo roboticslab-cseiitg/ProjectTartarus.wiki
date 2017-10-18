@@ -16,7 +16,7 @@ AgPi also provides Timer based predicates which allow for accurate delay and tim
 <br><b>Example for LED blinking:</b>
 * Commect a LED to Raspberry Pi at GPIO pins 1 (HIGH) and 0 (LOW).
 * Write the following code in a prolog file(in the working directory).
-<br> [Blink_Led](https://github.com/krishnarohila/Tartarus-test/blob/master/blink_led.pl)
+<br> [Blink_Led](https://github.com/tushar-semwal/ProjectTartarus/blob/master/AgPi%20codes/blink_led.pl)
 * Now start prolog with sudo permission(very important):
 <br>```$ sudo swipl```
 * Consult the `platform_pi.pl` using:
