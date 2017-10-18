@@ -1,3 +1,5 @@
+> The arguments passed to a predicate can take three forms - Input, Output or Both, and are denoted by symbols +, - and ? respect
+
 AgPi also provides Timer based predicates which allow for accurate delay and timing functionalities:
 1. ```delay(+T)```: Used to apply a delay of *t* milliseconds.
       * *t*: Time in milliseconds.
