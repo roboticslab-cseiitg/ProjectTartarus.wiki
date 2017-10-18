@@ -20,7 +20,7 @@
             <br>- Reg: Address of the register from which the value is to be read.
             <br>- Val: The value stored in the register returned by the command.
 
-#### Note: `wiringPiI2CReadReg16(Fd,Reg,Val)` and `wiringPiI2CWriteReg16(Fd,reg,Val)` are also available.
+#### Note: `wiringPiI2CReadReg16(+Fd,+Reg,-Val)` and `wiringPiI2CWriteReg16(+Fd,+Reg,+Val)` are also available.
 
 <br><b>Example for IMU:</b>
       1. Follow the first three steps of I2C to connect the IMU to Raspberry pi.
