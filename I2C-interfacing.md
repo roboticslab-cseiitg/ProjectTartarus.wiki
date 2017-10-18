@@ -1,3 +1,5 @@
+> The arguments passed to a predicate can take three forms - Input, Output or Both, and are denoted by symbols +, - and ? respect
+
 1. Connect the I2C device to the Raspberry Pi.
 2. Check if the device is connected properly using the command:
 <br>```$ sudo i2cdetect -y 1```
