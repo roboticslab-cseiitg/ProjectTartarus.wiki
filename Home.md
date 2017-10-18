@@ -55,6 +55,6 @@ Tartarus provides a range of predicates to be used in conjunction with agent pro
 			
 # AgPi: An interface for Tartarus and Raspberry Pi
 Tartarus has transcended its predecessor by diving into the realm of embedded systems such as Raspberry Pi. Through a WiringPi-Prolog wrapper, the mobile agents can now access the hardware inputs and output pins of a Raspberry Pi, making Tartarus a cross-device emulator software. 
-To avail AgPi, click [here](https://github.com/tushar-semwal/ProjectTartarus/wiki/AgPi:-Agents-on-Raspberry-Pi)!
+To avail AgPi and know more about it, click [here](https://github.com/tushar-semwal/ProjectTartarus/wiki/AgPi:-Agents-on-Raspberry-Pi)!
 
 			
