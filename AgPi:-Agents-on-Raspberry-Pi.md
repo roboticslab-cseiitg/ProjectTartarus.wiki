@@ -27,13 +27,15 @@ WiringPi is a C library which provides APIs to access the GPIO pins and other pe
        <br>This will start the Peripheral Interface. Make sure no errors occur during this step.
 13. Now the peripheral interface is ready, and you can use WiringPi-Prolog predicates to control the GPIO pins.
 
-## AgPi built-in predicates
-Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as in AgPi but just comes with a flavor of Prolog.
-
 ### GPIO pin mapping for WiringPi
 Below is the pin mapping between AgPi and Raspberry pins. The column **wPi** is the one which we use and its equivalent pin is under the column BCM. A physical hardware layout is also shown in the below figure.
+
 ![alt text](https://github.com/tushar-semwal/ProjectTartarus/blob/master/Images/gpio_readall1.png)
 
-### [General Purpose Input Output](https://github.com/tushar-semwal/ProjectTartarus/wiki/General-Purpose-Input-Output)
-### [I2C interfacing](https://github.com/tushar-semwal/ProjectTartarus/wiki/I2C-interfacing)
-### [Timer predicates](https://github.com/tushar-semwal/ProjectTartarus/wiki/Timer-predicates)
+
+## AgPi built-in predicates
+Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as in AgPi but just comes with a flavor of Prolog. The predicates available with AgPi are:
+
+### 1. [General Purpose Input Output](https://github.com/tushar-semwal/ProjectTartarus/wiki/General-Purpose-Input-Output)
+### 2. [I2C interfacing](https://github.com/tushar-semwal/ProjectTartarus/wiki/I2C-interfacing)
+### 3. [Timer predicates](https://github.com/tushar-semwal/ProjectTartarus/wiki/Timer-predicates)
