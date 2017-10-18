@@ -39,3 +39,4 @@ Since AgPi is a wrapper over WiringPi, the commands used in WiringPi are same as
 ### 1. [General Purpose Input Output](https://github.com/tushar-semwal/ProjectTartarus/wiki/General-Purpose-Input-Output)
 ### 2. [I2C interfacing](https://github.com/tushar-semwal/ProjectTartarus/wiki/I2C-interfacing)
 ### 3. [Timer predicates](https://github.com/tushar-semwal/ProjectTartarus/wiki/Timer-predicates)
+### 4. [Pulse Width Modulation](https://github.com/tushar-semwal/ProjectTartarus/wiki/Pulse-Width-Modulation)
