@@ -15,3 +15,22 @@
 7. ```physPinToGpio(+Pin,-T)```: This function returns the BCM_GPIO pin number of the supplied physical pin on the P1 connector.
       * Pin: wiringPi pin number.
       * T: Value of the physical pin number is returned in this variable.
+
+```
+Note: If you want to use a Pin as a PWM pin, set its mode to 2 using the command pinMode.
+For e.g., pinMode(1,2) 
+This will allow you to use Pin 1 as a PWM output pin (0 is for input, 1 for output and 2 for PWM).
+```
+<br><b>Example for LED blinking:</b>
+* Commect a LED to Raspberry Pi at GPIO pins 1(HIGH) and 0(LOW).
+* Write the following code in a prolog file(in the working directory).
+<br> [PWM_led](https://github.com/tushar-semwal/ProjectTartarus/blob/master/AgPi%20codes/pwm_led.pl)
+* Now start prolog with sudo permission(very important):
+<br>```$ sudo swipl```
+* Consult the `platform_pi.pl` using:
+<br>```?- consult('platform_pi.pl').``` 
+      <br>This will load all of the Tartarus predicates.
+* Execute the command:
+<br>```?- start_peripherals.```
+* Execute the following command to see the LED intensity change from minimum to maximum and back to the minimum.
+<br>```?- start.```
