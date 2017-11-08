@@ -22,10 +22,10 @@ For e.g., pinMode(1,2)
 This will allow you to use Pin 1 as a PWM output pin (0 is for input, 1 for output and 2 for PWM).
 ```
 <br><b>Example for LED blinking:</b>
-* Commect a LED to Raspberry Pi at GPIO pins 1(HIGH) and 0(LOW).
-* Write the following code in a prolog file(in the working directory).
+* Connect a LED (make sure to use a resistor of atleast 100 ohms) to the Raspberry Pi at GPIO pins 1 (positive terminal of led) and 0 (negative terminal).
+* Write the following code in a prolog file (in the working directory).
 <br> [PWM_led](https://github.com/tushar-semwal/ProjectTartarus/blob/master/AgPi%20codes/pwm_led.pl)
-* Now start prolog with sudo permission(very important):
+* Now start prolog with sudo permission (very important):
 <br>```$ sudo swipl```
 * Consult the `platform_pi.pl` using:
 <br>```?- consult('platform_pi.pl').``` 
