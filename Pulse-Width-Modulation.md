@@ -1,4 +1,4 @@
-1. ```digitalWriteByte(+T,_)```: This function writes the 8-bit byte supplied to the first 8 GPIO pins.It takes two write operations to the Pi’s GPIO hardware.
+1. ```digitalWriteByte(+T,_)```: This function writes the 8-bit byte supplied to the first 8 GPIO pins. It takes two write operations to the Pi’s GPIO hardware.
       * t: An integer value (max 255) that will be converted to 8-bit integer and written to GPIO pins 0 (lower bits) to 7 (higher bits).
    **Note: As a second arguement, an underscore '_' is provided.    
 2. ```pwmSetMode(+T)```: The PWM generator can run in 2 modes – “balanced” and “mark:space”. 
