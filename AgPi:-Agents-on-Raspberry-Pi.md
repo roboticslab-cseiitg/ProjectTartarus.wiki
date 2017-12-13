@@ -1,7 +1,7 @@
 # AgPi - An interface for Tartarus and Raspberry Pi
 
 ## Getting Started
-WiringPi is a C library which provides APIs to access the GPIO pins and other peripherals of Raspberry Pi. Thanks to the efforts of [Midhul Verma](https://github.com/webglider) and Nikhil Teja Alamanda, a WiringPi-Prolog wrapper was created as a part of the AgPi project. Through this wrapper, Tartarus agents can access the different peripherals of a Raspberry Pi and hence, transcended its predecessors. 
+WiringPi is a C library which provides APIs to access the GPIO pins and other peripherals of Raspberry Pi. Thanks to the efforts of [Midhul Verma](https://github.com/webglider) and Nikhil Teja Alamanda, a WiringPi-Prolog wrapper was created as a part of the AgPi project. Through this wrapper, Tartarus agents can access the different peripherals of a Raspberry Pi, such as GPIO pins, PWM, I2C, etc.
 > WiringPi-Prolog wrapper source code is maintained [here](https://github.com/webglider/WiringPi-Prolog).
 
 ### Installing and loading the WiringPi-Prolog interface
