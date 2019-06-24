@@ -39,19 +39,19 @@ Tartarus provides a range of predicates to be used in conjunction with agent pro
 
 | Platform predicates| Agent predicates| Log Server | Miscellaneous |
 |:-------------: |:-------------:|:-----:|:---------------:|
-| [start_tartarus/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/start_tartarus) | [create_mobile_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/create_mobile_agent) | [set_log_server/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/set_log_server)|[get_new_name/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/get_new_name)|
-| [close_tartarus/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/close_tartarus)  | [create_static_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/create_static_agent)|   [send_log/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/send_log) | [get_new_name_alpha/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/get_new_name_alpha)|
-|  [reset_tartarus/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/reset_tartarus)     |   [purge_agent/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/purge_agent)    |   -   | - |
-| [print_tartarus_status/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/print_tartarus_status) | [execute_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/execute_agent) | - | - |
-| [assert_file_to_tartarus/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/assert_file_to_tartarus)| [execute_agent/4](https://github.com/tushar-semwal/ProjectTartarus/wiki/execute_agent_4)| - | - |			
-| [get_tartarus_details/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/get_tartarus_details) | [add_payload/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/add_payload)	| - | - |
-| [set_token/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/set_token) | [remove_payload/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/remove_payload)| - | - |				
-| [load_tartarus_state/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/load_tartarus_state) | [clone_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/clone_agent) | - | - |	
-| [save_tartarus_state/1](https://github.com/tushar-semwal/ProjectTartarus/wiki/save_tartarus_state) | [move_agent/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/move_agent)  | - | - |
-| - |  [add_token/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/add_token) | - | - |		
-| - |  [save_agent/2](https://github.com/tushar-semwal/ProjectTartarus/wiki/save_agent) | - | - |
-| - | [isexist_agent/3](https://github.com/tushar-semwal/ProjectTartarus/wiki/isexist_agent)| - | - |
-| - | [list_agent/0](https://github.com/tushar-semwal/ProjectTartarus/wiki/list_agent) | - | - |
+| [start_tartarus/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/start_tartarus) | [create_mobile_agent/3](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/create_mobile_agent) | [set_log_server/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/set_log_server)|[get_new_name/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/get_new_name)|
+| [close_tartarus/0](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/close_tartarus)  | [create_static_agent/3](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/create_static_agent)|   [send_log/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/send_log) | [get_new_name_alpha/1](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/get_new_name_alpha)|
+|  [reset_tartarus/0](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/reset_tartarus)     |   [purge_agent/1](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/purge_agent)    |   -   | - |
+| [print_tartarus_status/0](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/print_tartarus_status) | [execute_agent/3](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/execute_agent) | - | - |
+| [assert_file_to_tartarus/1](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/assert_file_to_tartarus)| [execute_agent/4](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/execute_agent_4)| - | - |			
+| [get_tartarus_details/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/get_tartarus_details) | [add_payload/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/add_payload)	| - | - |
+| [set_token/1](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/set_token) | [remove_payload/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/remove_payload)| - | - |				
+| [load_tartarus_state/1](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/load_tartarus_state) | [clone_agent/3](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/clone_agent) | - | - |	
+| [save_tartarus_state/1](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/save_tartarus_state) | [move_agent/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/move_agent)  | - | - |
+| - |  [add_token/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/add_token) | - | - |		
+| - |  [save_agent/2](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/save_agent) | - | - |
+| - | [isexist_agent/3](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/isexist_agent)| - | - |
+| - | [list_agent/0](https://github.com/roboticslab-cseiitg/ProjectTartarus/wiki/list_agent) | - | - |
 			
 # AgPi: An interface for Tartarus and Raspberry Pi
 Tartarus has transcended its predecessor by diving into the realm of embedded systems such as Raspberry Pi. Through a WiringPi-Prolog wrapper, the mobile agents can now access the hardware inputs and output pins of a Raspberry Pi, making Tartarus a cross-device emulator software. 
